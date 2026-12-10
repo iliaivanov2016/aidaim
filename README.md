@@ -35,3 +35,5 @@ Ilia Ivanov,
 
 AidAim Software owner. 
 
+Email: aidaim2023@gmail.com
+
